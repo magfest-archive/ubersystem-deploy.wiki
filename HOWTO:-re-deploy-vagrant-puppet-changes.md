@@ -11,7 +11,7 @@ vagrant ssh
 ```
 Now you're logged into Vagrant/linux.
 
-2) Optional: if you want to update your local copies of the following puppet-related repositories by running the following command:
+2) Optional: If you want the latest changes from github, you can update your local copies of the following puppet-related repositories by running the following command:
 ```
 cd ~/uber
 ./update-all.sh
